@@ -1,0 +1,23 @@
+{
+  "name": "nocturne-film-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Nocturne — a premium cinematic film & motion studio website with GSAP, ScrollTrigger and Lenis.",
+  "type": "module",
+  "scripts": {
+    "generate": "node scripts/generate-pages.mjs",
+    "dev": "node scripts/generate-pages.mjs && vite",
+    "build": "node scripts/generate-pages.mjs && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/dm-mono": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.32"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}

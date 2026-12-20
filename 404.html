@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page Not Found — Nocturne</title>
+  <meta name="description" content="The page you were looking for could not be found. Return to Nocturne's home page or explore selected work.">
+  <meta name="theme-color" content="#080808">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nocturne">
+  <meta property="og:title" content="Page Not Found — Nocturne">
+  <meta property="og:description" content="The page you were looking for could not be found. Return to Nocturne's home page or explore selected work.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      d.classList.add("js");
+      if (!reduce) {
+        d.classList.add("has-motion");
+        try {
+          if (!sessionStorage.getItem("nocturne-intro-seen")) d.classList.add("intro");
+        } catch (error) {}
+      }
+      window.setTimeout(function () {
+        d.classList.remove("intro");
+        if (!d.hasAttribute("data-motion-ready")) d.classList.remove("has-motion");
+      }, 6000);
+    })();
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body id="top" data-page="notfound" data-page-label="Scene Missing">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="app" data-app>
+    <header class="site-header" data-header>
+  <div class="site-header__inner">
+    <a class="brand" href="/" aria-label="Nocturne — Home" data-cursor-label="Home">
+      <span class="brand__mark" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span>
+      <span class="brand__word">NOCTURNE</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary"><a class="site-nav__link" href="/work/">Work</a><a class="site-nav__link" href="/studio/">Studio</a><a class="site-nav__link" href="/contact/">Contact</a></nav>
+    <div class="site-header__actions">
+      <a class="header-cta" href="/contact/" data-magnetic="0.16" data-cursor-label="Say hello">
+        <span>Start a project</span><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+        <span class="menu-toggle__label">Menu</span>
+        <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" data-menu role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true" inert>
+  <div class="mobile-menu__inner">
+    <p class="mobile-menu__kicker"><span>Nocturne</span><span>Menu — 2026</span></p>
+    <nav class="mobile-menu__nav" aria-label="Mobile primary">
+      <a class="mobile-menu__link" href="/work/" data-menu-link>
+        <span class="mobile-menu__num">01</span>
+        <span class="mobile-menu__label">Work</span>
+        <span class="mobile-menu__note">Selected films & campaigns</span>
+      </a><a class="mobile-menu__link" href="/studio/" data-menu-link>
+        <span class="mobile-menu__num">02</span>
+        <span class="mobile-menu__label">Studio</span>
+        <span class="mobile-menu__note">People, process, point of view</span>
+      </a><a class="mobile-menu__link" href="/contact/" data-menu-link>
+        <span class="mobile-menu__num">03</span>
+        <span class="mobile-menu__label">Contact</span>
+        <span class="mobile-menu__note">Start a project</span>
+      </a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div>
+        <span class="mobile-menu__label-small">New business</span>
+        <a href="mailto:hello@nocturne.studio">hello@nocturne.studio</a>
+      </div>
+      <div>
+        <span class="mobile-menu__label-small">Follow</span>
+        <div class="mobile-menu__socials"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://vimeo.com/" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer">Behance</a></div>
+      </div>
+      <p class="mobile-menu__places">Paris — New York<br>Est. 2016</p>
+    </div>
+  </div>
+</div>
+<main id="main-content" class="page page--notfound">
+  <section class="page-hero notfound scene-dark" data-page-hero aria-labelledby="notfound-title">
+    <div class="container page-hero__inner notfound__inner">
+      <p class="eyebrow eyebrow--light" data-hero-animate><span class="eyebrow__num">404</span> Scene missing</p>
+      <h1 id="notfound-title" class="split-lines page-hero__title notfound__title" data-motion-text="lines" data-motion-manual aria-label="This frame went dark."><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">This frame</span></span><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">went <em>dark.</em></span></span></h1>
+      <p class="notfound__lede" data-hero-animate>The page you're looking for has been moved, cut, or never made it past the storyboard.</p>
+      <div class="notfound__actions" data-hero-animate>
+        <a class="btn btn--solid" href="/" data-magnetic="0.16" data-cursor-label="Back home"><span>Back to home</span><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <a class="btn btn--ghost" href="/work/" data-cursor-label="View work"><span>View our work</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer scene-dark" data-footer>
+  
+  <div class="footer-main container">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="/" aria-label="Nocturne — Home" data-cursor-label="Home">
+        <span class="brand__mark" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span>
+        <span class="brand__word">NOCTURNE</span>
+      </a>
+      <p>An independent film &amp; motion studio. We make stories that linger after the lights go out.</p>
+      <p class="footer-brand__places">Paris, FR — New York, US</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-col__title">Explore</h2>
+      <ul class="footer-col__list">
+        <li><a href="/work/" data-cursor-label="View">Selected work</a></li>
+        <li><a href="/studio/" data-cursor-label="View">The studio</a></li>
+        <li><a href="/contact/" data-cursor-label="View">Start a project</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-col__title">Connect</h2>
+      <ul class="footer-col__list">
+        <li><a href="mailto:hello@nocturne.studio" data-cursor-label="Email">hello@nocturne.studio</a></li>
+        <li><a href="mailto:press@nocturne.studio" data-cursor-label="Email">press@nocturne.studio</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-cursor-label="Open">Instagram <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="https://vimeo.com/" target="_blank" rel="noopener noreferrer" data-cursor-label="Open">Vimeo <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" data-cursor-label="Open">LinkedIn <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" data-cursor-label="Open">Behance <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-col--studios">
+      <h2 class="footer-col__title">Studios</h2>
+      <address class="footer-col__address">
+        <span>Paris</span>
+        14 Rue de la Fonderie<br>75011 Paris, France
+      </address>
+      <address class="footer-col__address">
+        <span>New York</span>
+        47 Bergen Street<br>Brooklyn, NY 11201
+      </address>
+    </div>
+  </div>
+  <div class="footer-legal container">
+    <span>© 2026 Nocturne Studio. All rights reserved.</span>
+    <span class="footer-clocks">
+      <span>Paris <time data-clock="paris">--:--</time></span>
+      <span>New York <time data-clock="ny">--:--</time></span>
+    </span>
+    <a class="footer-top" href="#top" data-cursor-label="Back to top">Back to top <svg class="icon icon--arrow-up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</footer>
+  </div>
+  <div class="preloader" data-preloader aria-hidden="true">
+  <div class="preloader__top">
+    <span>Paris — New York</span>
+    <span>Film &amp; Motion Studio</span>
+  </div>
+  <div class="preloader__center">
+    <span class="preloader__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span>
+    <span class="preloader__word">NOCTURNE</span>
+  </div>
+  <div class="preloader__bottom">
+    <span class="preloader__note">Loading scene 001 — <em>Stories that linger</em></span>
+    <span class="preloader__count"><span data-preloader-count>000</span><sup>%</sup></span>
+  </div>
+  <div class="preloader__bar" aria-hidden="true"><span data-preloader-bar></span></div>
+</div>
+  <div class="page-transition" data-page-transition aria-hidden="true">
+  <div class="page-transition__panels" aria-hidden="true">
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+  </div>
+  <div class="page-transition__content">
+    <span class="page-transition__kicker">Nocturne — Now viewing</span>
+    <span class="page-transition__label" data-transition-label>Selected Work</span>
+  </div>
+</div>
+  <div class="cursor" data-cursor aria-hidden="true"><span class="cursor__label" data-cursor-text></span></div>
+  <div class="sr-only" id="route-announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>

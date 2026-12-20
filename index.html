@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nocturne — Film &amp; Motion Studio</title>
+  <meta name="description" content="Nocturne is an independent film and motion studio in Paris and New York, making cinematic brand films, campaigns and music films for brands that would rather be felt than forgotten.">
+  <meta name="theme-color" content="#080808">
+  <meta name="color-scheme" content="dark light">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nocturne">
+  <meta property="og:title" content="Nocturne — Film &amp; Motion Studio">
+  <meta property="og:description" content="Nocturne is an independent film and motion studio in Paris and New York, making cinematic brand films, campaigns and music films for brands that would rather be felt than forgotten.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preload" as="image" href="/images/hero-dancer.webp" type="image/webp" fetchpriority="high">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      d.classList.add("js");
+      if (!reduce) {
+        d.classList.add("has-motion");
+        try {
+          if (!sessionStorage.getItem("nocturne-intro-seen")) d.classList.add("intro");
+        } catch (error) {}
+      }
+      window.setTimeout(function () {
+        d.classList.remove("intro");
+        if (!d.hasAttribute("data-motion-ready")) d.classList.remove("has-motion");
+      }, 6000);
+    })();
+  </script>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body id="top" data-page="home" data-page-label="Home">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="app" data-app>
+    <header class="site-header" data-header>
+  <div class="site-header__inner">
+    <a class="brand" href="/" aria-label="Nocturne — Home" data-cursor-label="Home">
+      <span class="brand__mark" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span>
+      <span class="brand__word">NOCTURNE</span>
+    </a>
+    <nav class="site-nav" aria-label="Primary"><a class="site-nav__link" href="/work/">Work</a><a class="site-nav__link" href="/studio/">Studio</a><a class="site-nav__link" href="/contact/">Contact</a></nav>
+    <div class="site-header__actions">
+      <a class="header-cta" href="/contact/" data-magnetic="0.16" data-cursor-label="Say hello">
+        <span>Start a project</span><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+        <span class="menu-toggle__label">Menu</span>
+        <span class="menu-toggle__icon" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+</header>
+<div class="mobile-menu" id="mobile-menu" data-menu role="dialog" aria-modal="true" aria-label="Site menu" aria-hidden="true" inert>
+  <div class="mobile-menu__inner">
+    <p class="mobile-menu__kicker"><span>Nocturne</span><span>Menu — 2026</span></p>
+    <nav class="mobile-menu__nav" aria-label="Mobile primary">
+      <a class="mobile-menu__link" href="/work/" data-menu-link>
+        <span class="mobile-menu__num">01</span>
+        <span class="mobile-menu__label">Work</span>
+        <span class="mobile-menu__note">Selected films & campaigns</span>
+      </a><a class="mobile-menu__link" href="/studio/" data-menu-link>
+        <span class="mobile-menu__num">02</span>
+        <span class="mobile-menu__label">Studio</span>
+        <span class="mobile-menu__note">People, process, point of view</span>
+      </a><a class="mobile-menu__link" href="/contact/" data-menu-link>
+        <span class="mobile-menu__num">03</span>
+        <span class="mobile-menu__label">Contact</span>
+        <span class="mobile-menu__note">Start a project</span>
+      </a>
+    </nav>
+    <div class="mobile-menu__foot">
+      <div>
+        <span class="mobile-menu__label-small">New business</span>
+        <a href="mailto:hello@nocturne.studio">hello@nocturne.studio</a>
+      </div>
+      <div>
+        <span class="mobile-menu__label-small">Follow</span>
+        <div class="mobile-menu__socials"><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://vimeo.com/" target="_blank" rel="noopener noreferrer">Vimeo</a><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer">Behance</a></div>
+      </div>
+      <p class="mobile-menu__places">Paris — New York<br>Est. 2016</p>
+    </div>
+  </div>
+</div>
+<main id="main-content" class="page page--home">
+  <section class="hero scene-dark" data-hero data-mouse-parallax aria-labelledby="hero-title">
+  <div class="hero__ambient" aria-hidden="true"></div>
+  <div class="hero__bg-word" aria-hidden="true" data-hero-depth data-mouse-depth="0.014">NOCTURNE</div>
+
+  <div class="hero__media" data-hero-media>
+    <span class="hero__glow" aria-hidden="true" data-hero-depth data-mouse-depth="-0.024"></span>
+    <img class="hero__img" src="/images/hero-dancer.webp" width="1500" height="2002" alt="A dancer in a flowing white dress suspended mid-movement against a black stage" fetchpriority="high" decoding="async" data-hero-image data-hero-depth data-mouse-depth="-0.012">
+  </div>
+
+  <div class="hero__inner container">
+    <div class="hero__copy">
+      <p class="hero__eyebrow" data-hero-animate>
+        <span class="dot" aria-hidden="true"></span>
+        Independent film &amp; motion studio
+        <span class="hero__eyebrow-sep" aria-hidden="true">/</span>
+        Paris — New York
+      </p>
+      <h1 id="hero-title" class="split-lines hero__title" data-motion-text="lines" data-motion-manual aria-label="Stories that linger after the lights go out."><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">Stories that</span></span><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">linger <em>after</em></span></span><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">the lights <em>go out.</em></span></span></h1>
+    </div>
+
+    <div class="hero__lower">
+      <div class="hero__bottom">
+        <p class="hero__lede" data-hero-animate>We are a film &amp; motion studio for brands that would rather be <em>felt</em> than forgotten.</p>
+        <div class="hero__actions" data-hero-animate>
+          <a class="btn btn--solid" href="/work/" data-magnetic="0.18" data-cursor-label="View work">
+            <span>Explore our work</span><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="#method" data-cursor-label="Our method">
+            <span>How we make films</span>
+            <span class="btn__dot" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+      <div class="hero__meta" data-hero-animate>
+        <span class="hero__scroll"><span class="hero__scroll-line" aria-hidden="true"></span>Scroll to begin</span>
+        <span class="hero__meta-right">Est. 2016 <span aria-hidden="true">—</span> 48 films <span aria-hidden="true">/</span> 19 awards</span>
+      </div>
+    </div>
+  </div>
+
+  <a class="hero__credit" href="/work/the-quiet-hours/" data-hero-animate data-cursor-label="View film" aria-label="Now showing: The Quiet Hours for Maison Élan, 2025">
+    <span class="hero__credit-kicker"><span class="dot" aria-hidden="true"></span>Now showing</span>
+    <span class="hero__credit-title">The Quiet Hours</span>
+    <span class="hero__credit-sub">Maison Élan — 2025</span>
+  </a>
+</section>
+  <section class="manifesto scene-paper" aria-labelledby="manifesto-title">
+  <div class="ticker" aria-hidden="true" data-ticker>
+    <div class="ticker__track" data-ticker-track>
+      <div class="ticker__group"><span class="ticker__item">Brand Films</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Direction</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Motion & VFX</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Color</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Original Score</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Sound Design</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Campaigns</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Editorial</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span></div>
+      <div class="ticker__group"><span class="ticker__item">Brand Films</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Direction</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Motion & VFX</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Color</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Original Score</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Sound Design</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Campaigns</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span><span class="ticker__item">Editorial</span><span class="ticker__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span></div>
+    </div>
+  </div>
+  <div class="container manifesto__inner">
+    <div class="manifesto__top">
+      <p class="eyebrow" data-reveal="fade-up"><span class="eyebrow__num">01</span> The studio</p>
+      <p class="manifesto__note" data-reveal="fade-up">Independent since 2016.<br>Paris &amp; New York.</p>
+    </div>
+
+    <h2 class="manifesto__statement display" id="manifesto-title" data-motion-text="words">We are a film &amp; motion studio for brands that would rather be <em>felt</em> than forgotten.</h2>
+
+    <div class="manifesto__bottom">
+      <div class="manifesto__body" data-reveal-group>
+        <p data-reveal-item>Nocturne exists for the stories that don't fit in a tagline. We partner with ambitious houses, founders and artists to make films with the pace, texture and restraint of cinema — then help them travel further than a screen.</p>
+        <p data-reveal-item>Strategy, direction, production and post live under one roof, so the idea never gets lost between departments.</p>
+        <a class="text-link" href="/studio/" data-reveal-item data-magnetic="0.1" data-cursor-label="Meet the studio"><span>Meet the studio</span><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+
+      <dl class="manifesto__stats" data-reveal-group>
+        <div class="stat" data-reveal-item>
+          <dt>Films &amp; campaigns</dt>
+          <dd><span data-count="48">48</span><sup>+</sup></dd>
+        </div>
+        <div class="stat" data-reveal-item>
+          <dt>International awards</dt>
+          <dd><span data-count="19">19</span></dd>
+        </div>
+        <div class="stat" data-reveal-item>
+          <dt>Countries filmed in</dt>
+          <dd><span data-count="11">11</span></dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="manifesto__clients" data-reveal="fade-up">
+      <span class="clients__label">Trusted by</span>
+      <ul class="clients__list">
+        <li>Maison Élan</li><li>Aurelia</li><li>KIN</li><li>Aether Motors</li><li>Fjord & Co</li><li>Atelier 9</li><li>Nordisk</li><li>Serein</li>
+      </ul>
+    </div>
+  </div>
+</section>
+  <section class="horizontal-scene scene-dark" id="featured-work" data-horizontal-gallery aria-labelledby="work-title">
+  <div class="horizontal-scene__pin">
+    <div class="horizontal-scene__head container">
+      <div class="horizontal-scene__headline">
+        <p class="eyebrow eyebrow--light" data-reveal="fade-up"><span class="eyebrow__num">02</span> Selected work</p>
+        <h2 id="work-title" class="split-lines horizontal-scene__title" data-motion-text="lines" aria-label="Five stories, brought into the light."><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">Five stories, brought into <em>the light.</em></span></span></h2>
+      </div>
+      <div class="horizontal-scene__aside" data-reveal="fade-up">
+        <p>From fragrance to electric grand tourers — a few frames we're proud to have made.</p>
+        <a class="text-link text-link--light" href="/work/" data-cursor-label="All work"><span>All projects</span><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+      </div>
+    </div>
+
+    <div class="horizontal-scene__viewport" data-horizontal-viewport>
+      <div class="horizontal-scene__track" data-horizontal-track>
+        <article class="work-card" data-work-card>
+    <a class="work-card__link" href="/work/the-quiet-hours/" data-cursor-label="View film" aria-label="View The Quiet Hours — Brand Film for Maison Élan, 2025">
+      <figure class="work-card__media" data-parallax-section>
+        <img src="/images/work-quiet-hours.webp" alt="Black and white portrait of a woman with her eyes closed, head tilted upward against darkness" loading="lazy" decoding="async" data-horizontal-parallax>
+        <span class="work-card__veil" aria-hidden="true"></span>
+        <span class="work-card__tag">Brand Film</span>
+        <span class="work-card__index" aria-hidden="true">01</span>
+      </figure>
+      <div class="work-card__meta">
+        <div class="work-card__meta-copy">
+          <h3 class="work-card__title">The Quiet Hours</h3>
+          <p class="work-card__client">Maison Élan <span aria-hidden="true">—</span> 2025</p>
+        </div>
+        <span class="work-card__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+    </a>
+  </article><article class="work-card" data-work-card>
+    <a class="work-card__link" href="/work/salt-and-silence/" data-cursor-label="View film" aria-label="View Salt &amp; Silence — Campaign Film for Aurelia, 2025">
+      <figure class="work-card__media" data-parallax-section>
+        <img src="/images/work-salt-silence.webp" alt="Dark teal ocean swell rolling beneath a soft pastel dawn sky" loading="lazy" decoding="async" data-horizontal-parallax>
+        <span class="work-card__veil" aria-hidden="true"></span>
+        <span class="work-card__tag">Campaign Film</span>
+        <span class="work-card__index" aria-hidden="true">02</span>
+      </figure>
+      <div class="work-card__meta">
+        <div class="work-card__meta-copy">
+          <h3 class="work-card__title">Salt & Silence</h3>
+          <p class="work-card__client">Aurelia <span aria-hidden="true">—</span> 2025</p>
+        </div>
+        <span class="work-card__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+    </a>
+  </article><article class="work-card" data-work-card>
+    <a class="work-card__link" href="/work/afterglow/" data-cursor-label="View film" aria-label="View Afterglow — Music Film for KIN, 2024">
+      <figure class="work-card__media" data-parallax-section>
+        <img src="/images/work-afterglow.webp" alt="Empty city street at night washed in neon magenta and deep blue light" loading="lazy" decoding="async" data-horizontal-parallax>
+        <span class="work-card__veil" aria-hidden="true"></span>
+        <span class="work-card__tag">Music Film</span>
+        <span class="work-card__index" aria-hidden="true">03</span>
+      </figure>
+      <div class="work-card__meta">
+        <div class="work-card__meta-copy">
+          <h3 class="work-card__title">Afterglow</h3>
+          <p class="work-card__client">KIN <span aria-hidden="true">—</span> 2024</p>
+        </div>
+        <span class="work-card__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+    </a>
+  </article><article class="work-card" data-work-card>
+    <a class="work-card__link" href="/work/chrome-meridian/" data-cursor-label="View film" aria-label="View Chrome Meridian — Automotive Film for Aether Motors, 2024">
+      <figure class="work-card__media" data-parallax-section>
+        <img src="/images/work-chrome.webp" alt="Orange sports car parked head-on in a dark forest clearing" loading="lazy" decoding="async" data-horizontal-parallax>
+        <span class="work-card__veil" aria-hidden="true"></span>
+        <span class="work-card__tag">Automotive Film</span>
+        <span class="work-card__index" aria-hidden="true">04</span>
+      </figure>
+      <div class="work-card__meta">
+        <div class="work-card__meta-copy">
+          <h3 class="work-card__title">Chrome Meridian</h3>
+          <p class="work-card__client">Aether Motors <span aria-hidden="true">—</span> 2024</p>
+        </div>
+        <span class="work-card__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+    </a>
+  </article><article class="work-card" data-work-card>
+    <a class="work-card__link" href="/work/north-of-nowhere/" data-cursor-label="View film" aria-label="View North of Nowhere — Travel Film for Fjord &amp; Co, 2023">
+      <figure class="work-card__media" data-parallax-section>
+        <img src="/images/work-north.webp" alt="Snow-covered mountain peaks beneath the Milky Way and a shooting star" loading="lazy" decoding="async" data-horizontal-parallax>
+        <span class="work-card__veil" aria-hidden="true"></span>
+        <span class="work-card__tag">Travel Film</span>
+        <span class="work-card__index" aria-hidden="true">05</span>
+      </figure>
+      <div class="work-card__meta">
+        <div class="work-card__meta-copy">
+          <h3 class="work-card__title">North of Nowhere</h3>
+          <p class="work-card__client">Fjord & Co <span aria-hidden="true">—</span> 2023</p>
+        </div>
+        <span class="work-card__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+    </a>
+  </article>
+      </div>
+    </div>
+
+    <div class="horizontal-scene__foot container">
+      <div class="gallery-counter" aria-hidden="true">
+        <span data-gallery-current>01</span><span class="gallery-counter__sep">/</span><span>05</span>
+      </div>
+      <div class="gallery-rail" aria-hidden="true"><span data-gallery-progress></span></div>
+      <p class="gallery-hint" aria-hidden="true">
+        <span class="gallery-hint__drag">Drag or swipe sideways</span>
+        <span class="gallery-hint__scroll">Scroll to explore</span>
+      </p>
+    </div>
+  </div>
+</section>
+  <section class="interlude" data-interlude data-parallax-section aria-labelledby="interlude-quote">
+  <figure class="interlude__media" data-interlude-media>
+    <img src="/images/interlude-mountains.webp" width="2000" height="1192" alt="Mist spilling over green mountain cliffs as the sun breaks through at dusk" loading="lazy" decoding="async" data-interlude-image data-parallax-image>
+  </figure>
+  <div class="interlude__scrim" aria-hidden="true"></div>
+  <p class="interlude__caption" aria-hidden="true"><span class="dot"></span>On location — Highlands, 2025</p>
+  <div class="interlude__content container">
+    <p class="eyebrow eyebrow--light" data-reveal="fade-up"><span class="eyebrow__num">✦</span> From the field — Client voices</p>
+    <blockquote class="interlude__quote split-lines" id="interlude-quote" data-motion-text="lines" aria-label="“They didn't make us a campaign. They made us a feeling people wanted to live inside.”">
+      <span class="motion-line-mask" aria-hidden="true"><span class="motion-line">“They didn't make us a campaign.</span></span><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">They made us a <em>feeling</em></span></span><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">people wanted to live inside.”</span></span>
+    </blockquote>
+    <footer class="interlude__cite" data-reveal="fade-up">
+      <span class="interlude__monogram" aria-hidden="true">CL</span>
+      <div>
+        <strong>Camille Laurent</strong>
+        <span>Global Creative Director, Maison Élan</span>
+      </div>
+    </footer>
+  </div>
+</section>
+  <section class="process scene-paper" id="method" data-process-scene aria-labelledby="process-title">
+  <div class="process__pin" data-process-pin>
+    <div class="process__head">
+      <div class="process__head-left">
+        <p class="eyebrow" data-reveal="fade-up"><span class="eyebrow__num">03</span> The Nocturne method</p>
+        <h2 id="process-title" class="split-lines process__title" data-motion-text="lines" aria-label="How a feeling becomes a frame."><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">How a feeling</span></span><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">becomes a <em>frame.</em></span></span></h2>
+      </div>
+      <p class="process__intro" data-reveal="fade-up">One process, three movements. The same care goes into a thirty-second film as a thirty-minute one.</p>
+    </div>
+
+    <div class="process__grid">
+      <div class="process__copycol">
+        <div class="process__copies" data-process-copies>
+          <article class="process__copy" data-process-copy>
+            <span class="process__step"><span>01</span> — Listen</span>
+            <h3 class="process__copy-title">Find the pulse.</h3>
+            <p class="process__copy-body">Before a single frame, we find the heartbeat of your story — the tension, the want, the thing left unsaid. Strategy lives here, but so does instinct.</p>
+            <p class="process__tags">Discovery · Research · Narrative</p>
+          </article><article class="process__copy" data-process-copy>
+            <span class="process__step"><span>02</span> — Build</span>
+            <h3 class="process__copy-title">Make the world.</h3>
+            <p class="process__copy-body">Direction, design, motion and sound move as one crew. Every frame earns its place. Nothing is decorative; everything is there to make you feel something.</p>
+            <p class="process__tags">Direction · Production · Design · Motion</p>
+          </article><article class="process__copy" data-process-copy>
+            <span class="process__step"><span>03</span> — Release</span>
+            <h3 class="process__copy-title">Cut to the feeling.</h3>
+            <p class="process__copy-body">In the edit, we find the rhythm. The look, the score, the silence — tuned frame by frame until the film stays with you long after the screen goes dark.</p>
+            <p class="process__tags">Edit · Color · Sound · Delivery</p>
+          </article>
+        </div>
+        <div class="process__nav" aria-hidden="true">
+          <span class="process__index" data-process-index>01</span>
+          <span class="process__total">/ 03</span>
+          <span class="process__rail"><span class="process__rail-fill" data-process-progress></span></span>
+        </div>
+      </div>
+
+      <div class="process__visuals" data-process-visuals>
+        <figure class="process__panel" data-process-panel>
+          <img src="/images/work-quiet-hours.webp" alt="Black and white portrait of a woman with closed eyes, face lifted into the light" loading="lazy" decoding="async">
+          <figcaption class="process__caption"><span class="dot" aria-hidden="true"></span><span class="process__caption-text">Discovery — Paris, France</span></figcaption>
+        </figure><figure class="process__panel" data-process-panel>
+          <img src="/images/process-build.webp" alt="Vintage film projector casting a bright beam of light through smoke in a dark room" loading="lazy" decoding="async">
+          <figcaption class="process__caption"><span class="dot" aria-hidden="true"></span><span class="process__caption-text">Production — Light through smoke</span></figcaption>
+        </figure><figure class="process__panel" data-process-panel>
+          <img src="/images/process-cut.webp" alt="Rows of empty dark cinema seats facing a softly glowing blank screen" loading="lazy" decoding="async">
+          <figcaption class="process__caption"><span class="dot" aria-hidden="true"></span><span class="process__caption-text">The edit — Theatre 04, 02:10</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+</section>
+  <section class="services scene-dark" aria-labelledby="services-title">
+  <div class="container">
+    <div class="services__head">
+      <div class="services__head-left">
+        <p class="eyebrow eyebrow--light" data-reveal="fade-up"><span class="eyebrow__num">04</span> What we make</p>
+        <h2 id="services-title" class="split-lines services__title" data-motion-text="lines" aria-label="One studio, every frame of it."><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">One studio,</span></span><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">every <em>frame</em> of it.</span></span></h2>
+      </div>
+      <p class="services__intro" data-reveal="fade-up">From the first spark to the final mix, our disciplines sit in one room — so nothing gets lost in translation.</p>
+    </div>
+
+    <div class="services__list" data-services>
+      <a class="service-row" href="/contact/" data-service-row data-service-index="0" data-cursor-label="Start a brief" data-reveal="fade-up">
+        <span class="service-row__num">01</span>
+        <div class="service-row__body">
+          <h3 class="service-row__title">Brand Films</h3>
+          <p class="service-row__desc">Cinematic stories that make a brand mean something.</p>
+        </div>
+        <span class="service-row__tags">Strategy · Script · Direction · Production</span>
+        <span class="service-row__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a><a class="service-row" href="/contact/" data-service-row data-service-index="1" data-cursor-label="Start a brief" data-reveal="fade-up">
+        <span class="service-row__num">02</span>
+        <div class="service-row__body">
+          <h3 class="service-row__title">Campaigns</h3>
+          <p class="service-row__desc">Worlds that hold together across every frame and feed.</p>
+        </div>
+        <span class="service-row__tags">Art Direction · Stills · Editorial · Social Cuts</span>
+        <span class="service-row__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a><a class="service-row" href="/contact/" data-service-row data-service-index="2" data-cursor-label="Start a brief" data-reveal="fade-up">
+        <span class="service-row__num">03</span>
+        <div class="service-row__body">
+          <h3 class="service-row__title">Motion & VFX</h3>
+          <p class="service-row__desc">Design, animation and finish that reward a second look.</p>
+        </div>
+        <span class="service-row__tags">CGI · 2D/3D Motion · Compositing · Grade</span>
+        <span class="service-row__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a><a class="service-row" href="/contact/" data-service-row data-service-index="3" data-cursor-label="Start a brief" data-reveal="fade-up">
+        <span class="service-row__num">04</span>
+        <div class="service-row__body">
+          <h3 class="service-row__title">Music & Sound</h3>
+          <p class="service-row__desc">Scores and sound design that stay long after the picture fades.</p>
+        </div>
+        <span class="service-row__tags">Original Score · Sound Design · Mix</span>
+        <span class="service-row__arrow" aria-hidden="true"><svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </a>
+      <div class="services__preview" data-service-preview aria-hidden="true">
+        <img class="services__preview-img is-active" data-service-image="0" src="/images/work-quiet-hours.webp" alt="" loading="lazy" decoding="async"><img class="services__preview-img" data-service-image="1" src="/images/work-chrome.webp" alt="" loading="lazy" decoding="async"><img class="services__preview-img" data-service-image="2" src="/images/work-light.webp" alt="" loading="lazy" decoding="async"><img class="services__preview-img" data-service-image="3" src="/images/service-sound.webp" alt="" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer scene-dark" data-footer>
+  <section class="footer-cta" aria-labelledby="cta-title">
+      <div class="container footer-cta__inner">
+        <div class="footer-cta__copy">
+          <p class="eyebrow eyebrow--light" data-reveal="fade-up"><span class="eyebrow__num">✦</span> Have a project in mind?</p>
+          <h2 id="cta-title" class="split-lines footer-cta__title display" data-motion-text="lines" aria-label="Have a story worth telling?"><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">Have a story</span></span><span class="motion-line-mask" aria-hidden="true"><span class="motion-line">worth <em>telling?</em></span></span></h2>
+          <p class="footer-cta__note" data-reveal="fade-up">Tell us what keeps you up at night. We usually reply within two working days.</p>
+        </div>
+        <a class="circle-cta" href="/contact/" data-magnetic="0.22" data-cursor-label="Start a project" aria-label="Start a project">
+          <span class="circle-cta__inner">
+            <span class="circle-cta__text">Start a<br>project</span>
+            <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </a>
+      </div>
+    </section>
+  <div class="footer-main container">
+    <div class="footer-brand">
+      <a class="brand brand--footer" href="/" aria-label="Nocturne — Home" data-cursor-label="Home">
+        <span class="brand__mark" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span>
+        <span class="brand__word">NOCTURNE</span>
+      </a>
+      <p>An independent film &amp; motion studio. We make stories that linger after the lights go out.</p>
+      <p class="footer-brand__places">Paris, FR — New York, US</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-col__title">Explore</h2>
+      <ul class="footer-col__list">
+        <li><a href="/work/" data-cursor-label="View">Selected work</a></li>
+        <li><a href="/studio/" data-cursor-label="View">The studio</a></li>
+        <li><a href="/contact/" data-cursor-label="View">Start a project</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-col__title">Connect</h2>
+      <ul class="footer-col__list">
+        <li><a href="mailto:hello@nocturne.studio" data-cursor-label="Email">hello@nocturne.studio</a></li>
+        <li><a href="mailto:press@nocturne.studio" data-cursor-label="Email">press@nocturne.studio</a></li>
+        <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" data-cursor-label="Open">Instagram <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="https://vimeo.com/" target="_blank" rel="noopener noreferrer" data-cursor-label="Open">Vimeo <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" data-cursor-label="Open">LinkedIn <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li><li><a href="https://www.behance.net/" target="_blank" rel="noopener noreferrer" data-cursor-label="Open">Behance <svg class="icon icon--arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 19 19 5M8.5 5H19v10.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-col--studios">
+      <h2 class="footer-col__title">Studios</h2>
+      <address class="footer-col__address">
+        <span>Paris</span>
+        14 Rue de la Fonderie<br>75011 Paris, France
+      </address>
+      <address class="footer-col__address">
+        <span>New York</span>
+        47 Bergen Street<br>Brooklyn, NY 11201
+      </address>
+    </div>
+  </div>
+  <div class="footer-legal container">
+    <span>© 2026 Nocturne Studio. All rights reserved.</span>
+    <span class="footer-clocks">
+      <span>Paris <time data-clock="paris">--:--</time></span>
+      <span>New York <time data-clock="ny">--:--</time></span>
+    </span>
+    <a class="footer-top" href="#top" data-cursor-label="Back to top">Back to top <svg class="icon icon--arrow-up" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </div>
+</footer>
+  </div>
+  <div class="preloader" data-preloader aria-hidden="true">
+  <div class="preloader__top">
+    <span>Paris — New York</span>
+    <span>Film &amp; Motion Studio</span>
+  </div>
+  <div class="preloader__center">
+    <span class="preloader__star" aria-hidden="true"><svg class="icon icon--star" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 0c.9 6.9 4.2 10.2 12 12-7.8 1.8-11.1 5.1-12 12-.9-6.9-4.2-10.2-12-12C7.8 10.2 11.1 6.9 12 0Z" fill="currentColor"/></svg></span>
+    <span class="preloader__word">NOCTURNE</span>
+  </div>
+  <div class="preloader__bottom">
+    <span class="preloader__note">Loading scene 001 — <em>Stories that linger</em></span>
+    <span class="preloader__count"><span data-preloader-count>000</span><sup>%</sup></span>
+  </div>
+  <div class="preloader__bar" aria-hidden="true"><span data-preloader-bar></span></div>
+</div>
+  <div class="page-transition" data-page-transition aria-hidden="true">
+  <div class="page-transition__panels" aria-hidden="true">
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+    <span class="page-transition__panel"></span>
+  </div>
+  <div class="page-transition__content">
+    <span class="page-transition__kicker">Nocturne — Now viewing</span>
+    <span class="page-transition__label" data-transition-label>Selected Work</span>
+  </div>
+</div>
+  <div class="cursor" data-cursor aria-hidden="true"><span class="cursor__label" data-cursor-text></span></div>
+  <div class="sr-only" id="route-announcer" role="status" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
